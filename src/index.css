@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Space Grotesk", sans-serif;
+
+  /* Cinema Design System Colors */
+  --color-primary: #ffb1c3;
+  --color-primary-container: #ff4b89;
+  --color-on-primary: #66002c;
+  --color-surface: #131313;
+  --color-surface-dim: #131313;
+  --color-surface-container-lowest: #0e0e0e;
+  --color-surface-container-low: #1b1b1b;
+  --color-surface-container: #1f1f1f;
+  --color-surface-container-high: #2a2a2a;
+  --color-surface-container-highest: #353535;
+  --color-on-surface: #e2e2e2;
+  --color-on-surface-variant: #e5bcc4;
+  --color-outline-variant: #5c3f45;
+  --color-tertiary: #00dbe9;
+  --color-tertiary-container: #00a0aa;
+}
+
+@layer base {
+  body {
+    @apply bg-surface-container-lowest text-on-surface font-sans antialiased overflow-hidden;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-surface-container/60 backdrop-blur-3xl;
+  }
+  
+  .neon-glow {
+    box-shadow: 0 0 20px rgba(255, 177, 195, 0.2);
+  }
+
+  .vertical-gradient-overlay {
+    background: linear-gradient(to top, #0e0e0e 0%, rgba(14, 14, 14, 0.8) 30%, transparent 100%);
+  }
+
+  .side-gradient-overlay {
+    background: linear-gradient(to left, rgba(14, 14, 14, 0.4) 0%, transparent 100%);
+  }
+}

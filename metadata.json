@@ -1,0 +1,6 @@
+{
+  "name": "CineSwipe",
+  "description": "A cinematic movie discovery app with a immersive, gesture-driven interface for browsing trailers and metadata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
